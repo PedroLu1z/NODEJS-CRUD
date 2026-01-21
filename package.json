@@ -1,0 +1,31 @@
+{
+  "name": "nodejs-crud",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PedroLu1z/NODEJS-CRUD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PedroLu1z/NODEJS-CRUD/issues"
+  },
+  "homepage": "https://github.com/PedroLu1z/NODEJS-CRUD#readme",
+  "dependencies": {
+    "@prisma/client": "6.19",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "prisma": "6.19"
+  }
+}
